@@ -1,0 +1,3 @@
+- Laat zien welke links in de README's van al je openbare repositories dood of verhuisd zijn, en op welke regel.
+- Controleert ook bestanden, afbeeldingen en koppen binnen je eigen repositories.
+- De controle draait elke week vanzelf op GitHub; de lijst is op te slaan voor Excel.
